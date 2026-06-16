@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1650" viewBox="0 0 2300 1650">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,4 L0,8 z" fill="#64748b"/></marker>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.12"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="#fbfbf8"/>
+<text x="1150.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#111827" text-anchor="middle">Diagrama UML de Componentes - Arquitectura por capas</text>
+<text x="1150.0" y="76" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#4b5563" text-anchor="middle">DataAccess -&gt; BusinessLogic -&gt; WebApi | Las circunferencias representan interfaces</text>
+<rect x="45" y="85" width="505" height="1435" rx="10" fill="#ffffff" stroke="#2c5d78" stroke-width="2.4" stroke-dasharray="8 7"/>
+<rect x="63" y="61" width="190" height="42" rx="7" fill="#ffffff" stroke="#2c5d78" stroke-width="2.4"/>
+<text x="83" y="89" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#2c5d78" text-anchor="start">DataAccess</text>
+<rect x="640" y="85" width="805" height="1435" rx="10" fill="#ffffff" stroke="#8a6d1d" stroke-width="2.4" stroke-dasharray="8 7"/>
+<rect x="658" y="61" width="235" height="42" rx="7" fill="#ffffff" stroke="#8a6d1d" stroke-width="2.4"/>
+<text x="678" y="89" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#8a6d1d" text-anchor="start">BusinessLogic</text>
+<rect x="1625" y="85" width="630" height="1435" rx="10" fill="#ffffff" stroke="#2f6f46" stroke-width="2.4" stroke-dasharray="8 7"/>
+<rect x="1643" y="61" width="130" height="42" rx="7" fill="#ffffff" stroke="#2f6f46" stroke-width="2.4"/>
+<text x="1663" y="89" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#2f6f46" text-anchor="start">WebApi</text>
+<polyline points="485,187.0 537.5,187.0 537.5,180 574,180" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,292.0 537.5,292.0 537.5,250 574,250" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,397.0 537.5,397.0 537.5,395 574,395" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,502.0 537.5,502.0 537.5,535 574,535" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,682.0 537.5,682.0 537.5,710 574,710" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,787.0 537.5,787.0 537.5,805 574,805" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,892.0 537.5,892.0 537.5,1045 574,1045" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,997.0 537.5,997.0 537.5,1160 574,1160" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="485,1102.0 537.5,1102.0 537.5,1265 574,1265" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="606,250 682.5,250 682.5,172.0 775,172.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,250 682.5,250 682.5,457.0 775,457.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,180 682.5,180 682.5,172.0 775,172.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,180 682.5,180 682.5,267.0 775,267.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,395 682.5,395 682.5,362.0 775,362.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,535 682.5,535 682.5,552.0 775,552.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,535 682.5,535 682.5,647.0 775,647.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,710 682.5,710 682.5,777.0 775,777.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,710 682.5,710 682.5,967.0 775,967.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,805 682.5,805 682.5,777.0 775,777.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,805 682.5,805 682.5,872.0 775,872.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,805 682.5,805 682.5,552.0 775,552.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,1045 682.5,1045 682.5,1372.0 775,1372.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,1160 682.5,1160 682.5,1277.0 775,1277.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,1160 682.5,1160 682.5,1372.0 775,1372.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,1160 682.5,1160 682.5,172.0 775,172.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="606,1265 682.5,1265 682.5,1467.0 775,1467.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1275,172.0 1395.0,172.0 1395.0,175 1499,175" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,267.0 1395.0,267.0 1395.0,280 1499,280" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,362.0 1395.0,362.0 1395.0,385 1499,385" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,457.0 1395.0,457.0 1395.0,455 1499,455" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,552.0 1395.0,552.0 1395.0,545 1499,545" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,647.0 1395.0,647.0 1395.0,620 1499,620" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,777.0 1395.0,777.0 1395.0,735 1499,735" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,872.0 1395.0,872.0 1395.0,805 1499,805" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,967.0 1395.0,967.0 1395.0,915 1499,915" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,1062.0 1395.0,1062.0 1395.0,995 1499,995" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,1157.0 1300.0,1157.0 1300.0,1085 1309,1085" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,1277.0 1395.0,1277.0 1395.0,1170 1499,1170" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,1372.0 1395.0,1372.0 1395.0,1355 1499,1355" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1275,1467.0 1395.0,1467.0 1395.0,1460 1499,1460" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1740,642.0 1627.5,642.0 1627.5,875 1531,875" fill="none" stroke="#64748b" stroke-width="1.6" opacity="0.82"/>
+<polyline points="1531,175 1627.5,175 1627.5,172.0 1740,172.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,280 1627.5,280 1627.5,277.0 1740,277.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,385 1627.5,385 1627.5,382.0 1740,382.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,455 1627.5,455 1627.5,382.0 1740,382.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,545 1627.5,545 1627.5,542.0 1740,542.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,620 1627.5,620 1627.5,542.0 1740,542.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,735 1627.5,735 1627.5,737.0 1740,737.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,805 1627.5,805 1627.5,737.0 1740,737.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,875 1627.5,875 1627.5,737.0 1740,737.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,875 1627.5,875 1627.5,947.0 1740,947.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,915 1627.5,915 1627.5,842.0 1740,842.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,995 1627.5,995 1627.5,947.0 1740,947.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,1170 1627.5,1170 1627.5,1117.0 1740,1117.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,1170 1627.5,1170 1627.5,1222.0 1740,1222.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,1355 1627.5,1355 1627.5,1357.0 1740,1357.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1531,1460 1627.5,1460 1627.5,1462.0 1740,1462.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<polyline points="1341,1085 1050.0,1085 1050.0,1062.0 775,1062.0" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)" opacity="0.82"/>
+<path d="M 1740 642 C 1650 642, 1605 760, 1531 875" fill="none" stroke="#7c3aed" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)" opacity="0.75"/>
+<circle cx="590" cy="250" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="228" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IOrderRepository</text>
+<circle cx="590" cy="180" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="158" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IShippingTypeRepository</text>
+<circle cx="590" cy="395" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="373" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">ISalesReportRepository</text>
+<circle cx="590" cy="535" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="513" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IPromotionRepository</text>
+<circle cx="590" cy="710" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="688" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IProductLineRepository</text>
+<circle cx="590" cy="805" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="783" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IProductRepository</text>
+<circle cx="590" cy="1045" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="1023" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">ISessionRepository</text>
+<circle cx="590" cy="1160" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="1138" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IUserRepository</text>
+<circle cx="590" cy="1265" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="614" y="1243" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="start">IAuditRepository</text>
+<circle cx="1515" cy="175" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="153" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IOrderLogic</text>
+<circle cx="1515" cy="280" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IShippingTypeLogic</text>
+<circle cx="1515" cy="385" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="363" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">ISalesReportLogic</text>
+<circle cx="1515" cy="455" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="433" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IProductTopSoldLogic</text>
+<circle cx="1515" cy="545" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="523" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IPromotionService</text>
+<circle cx="1515" cy="620" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="598" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IPromotionLogic</text>
+<circle cx="1515" cy="735" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="713" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IProductAdminLogic</text>
+<circle cx="1515" cy="805" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="783" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IProductCatalogSearchLogic</text>
+<circle cx="1515" cy="875" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="853" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IUploadStorage</text>
+<circle cx="1515" cy="915" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="893" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IProductLineLogic</text>
+<circle cx="1515" cy="995" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="973" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IProductImportLogic</text>
+<circle cx="1515" cy="1170" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="1148" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IUserLogic</text>
+<circle cx="1515" cy="1355" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="1333" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">ISessionLogic</text>
+<circle cx="1515" cy="1460" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1491" y="1438" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="end">IAuditService</text>
+<circle cx="1325" cy="1085" r="16" fill="#ffffff" stroke="#333333" stroke-width="2.2"/>
+<text x="1325" y="1061" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#333" text-anchor="middle">IProductImporterLoader</text>
+<rect x="95" y="155" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="167" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="171" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="180" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ShippingTypeRepository</text>
+<rect x="95" y="260" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="272" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="276" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="285" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="299.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">OrderRepository</text>
+<rect x="95" y="365" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="377" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="381" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="390" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SalesReportRepository</text>
+<rect x="95" y="470" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="482" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="486" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="495" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="509.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">PromotionRepository</text>
+<rect x="95" y="650" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="662" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="666" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="675" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="689.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductLineRepository</text>
+<rect x="95" y="755" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="767" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="771" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="780" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="794.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductRepository</text>
+<rect x="95" y="860" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="872" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="876" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="885" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="899.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SessionRepository</text>
+<rect x="95" y="965" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="977" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="981" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="990" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="1004.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">UserRepository</text>
+<rect x="95" y="1070" width="390" height="64" rx="6" ry="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="2"/>
+<rect x="447" y="1082" width="22" height="20" fill="none" stroke="#2c5d78" stroke-width="1.7"/>
+<rect x="439" y="1086" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<rect x="439" y="1095" width="11" height="6" fill="#e8f4fc" stroke="#2c5d78" stroke-width="1.4"/>
+<text x="290.0" y="1109.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">AuditRepository</text>
+<rect x="775" y="140" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="152" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="156" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="165" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="179.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">OrderLogic</text>
+<rect x="775" y="235" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="247" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="251" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="260" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="274.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ShippingTypeLogic</text>
+<rect x="775" y="330" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="342" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="346" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="355" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SalesReportLogic</text>
+<rect x="775" y="425" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="437" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="441" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="450" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="464.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductTopSoldLogic</text>
+<rect x="775" y="520" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="532" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="536" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="545" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">PromotionService</text>
+<rect x="775" y="615" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="627" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="631" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="640" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="654.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">PromotionLogic</text>
+<rect x="775" y="745" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="757" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="761" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="770" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="784.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductAdminLogic</text>
+<rect x="775" y="840" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="852" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="856" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="865" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="879.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductCatalogSearchLogic</text>
+<rect x="775" y="935" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="947" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="951" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="960" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="974.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductLineLogic</text>
+<rect x="775" y="1030" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="1042" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="1046" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="1055" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="1069.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductImportLogic</text>
+<rect x="775" y="1125" width="500" height="64" rx="6" ry="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="2"/>
+<rect x="1237" y="1137" width="22" height="20" fill="none" stroke="#6f4a7f" stroke-width="1.7"/>
+<rect x="1229" y="1141" width="11" height="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="1.4"/>
+<rect x="1229" y="1150" width="11" height="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="1.4"/>
+<text x="1025.0" y="1164.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductImporterLoader</text>
+<rect x="775" y="1245" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="1257" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="1261" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="1270" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="1284.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">UserLogic</text>
+<rect x="775" y="1340" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="1352" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="1356" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="1365" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="1379.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SessionLogic</text>
+<rect x="775" y="1435" width="500" height="64" rx="6" ry="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="2"/>
+<rect x="1237" y="1447" width="22" height="20" fill="none" stroke="#8a6d1d" stroke-width="1.7"/>
+<rect x="1229" y="1451" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<rect x="1229" y="1460" width="11" height="6" fill="#fff4cf" stroke="#8a6d1d" stroke-width="1.4"/>
+<text x="1025.0" y="1474.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">AuditService</text>
+<rect x="1740" y="140" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="152" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="156" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="165" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="179.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">OrdersController</text>
+<rect x="1740" y="245" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="257" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="261" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="270" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ShippingTypesController</text>
+<rect x="1740" y="350" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="362" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="366" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="375" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SalesReportController</text>
+<rect x="1740" y="510" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="522" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="526" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="535" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="549.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">PromotionsController</text>
+<rect x="1740" y="705" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="717" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="721" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="730" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="744.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductsController</text>
+<rect x="1740" y="810" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="822" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="826" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="835" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="849.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductLinesController</text>
+<rect x="1740" y="915" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="927" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="931" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="940" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="954.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ProductImportersController</text>
+<rect x="1740" y="1085" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="1097" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="1101" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="1110" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="1124.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">UsersController</text>
+<rect x="1740" y="1190" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="1202" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="1206" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="1215" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="1229.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">ClientsController</text>
+<rect x="1740" y="1325" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="1337" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="1341" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="1350" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="1364.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">SessionController</text>
+<rect x="1740" y="1430" width="410" height="64" rx="6" ry="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="2"/>
+<rect x="2112" y="1442" width="22" height="20" fill="none" stroke="#2f6f46" stroke-width="1.7"/>
+<rect x="2104" y="1446" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<rect x="2104" y="1455" width="11" height="6" fill="#eafaf1" stroke="#2f6f46" stroke-width="1.4"/>
+<text x="1945.0" y="1469.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">AuditController</text>
+<rect x="1740" y="610" width="410" height="64" rx="6" ry="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="2"/>
+<rect x="2112" y="622" width="22" height="20" fill="none" stroke="#6f4a7f" stroke-width="1.7"/>
+<rect x="2104" y="626" width="11" height="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="1.4"/>
+<rect x="2104" y="635" width="11" height="6" fill="#f5eef8" stroke="#6f4a7f" stroke-width="1.4"/>
+<text x="1945.0" y="649.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#1f2933" text-anchor="middle">LocalUploadStorage</text>
+<rect x="70" y="1560" width="1020" height="58" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="105" y="1577" width="34" height="22" rx="4" fill="#e8f4fc" stroke="#2c5d78"/>
+<text x="151" y="1595" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#1f2933" text-anchor="start">Repositorio</text>
+<rect x="350" y="1577" width="34" height="22" rx="4" fill="#fff4cf" stroke="#8a6d1d"/>
+<text x="396" y="1595" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#1f2933" text-anchor="start">Lógica/servicio</text>
+<rect x="595" y="1577" width="34" height="22" rx="4" fill="#eafaf1" stroke="#2f6f46"/>
+<text x="641" y="1595" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#1f2933" text-anchor="start">Controller</text>
+<rect x="840" y="1577" width="34" height="22" rx="4" fill="#f5eef8" stroke="#6f4a7f"/>
+<text x="886" y="1595" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#1f2933" text-anchor="start">Infraestructura</text>
+</svg>
